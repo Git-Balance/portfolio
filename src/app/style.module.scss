@@ -1,0 +1,11 @@
+@use "nord/src/sass/nord.scss";
+
+body {
+  background-color: nord.$nord0;
+  color: nord.$nord8;
+}
+
+.header {
+  color: nord.$nord0;
+  background: red;
+}

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import styles from "./page.module.css";
+import nordstyles from "./style.module.scss"
 
 export default function Home() {
   return (
@@ -14,7 +15,7 @@ export default function Home() {
           priority
         />
         <div className={styles.intro}>
-          <h1>
+          <h1 className={nordstyles.header}>
             To get started, edit the{" "}
             <code className={styles.code}>page.tsx</code> file.
           </h1>
