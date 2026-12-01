@@ -8,17 +8,21 @@
     "start": "next start"
   },
   "dependencies": {
-    "next": "16.4.3",
+    "next": "16.4.6",
     "nord": "^0.2.1",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
     "babel-plugin-react-compiler": "1.0.0",
     "sass": "^1.107.1",
     "typescript": "^5"
+  },
+  "overrides": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0"
   }
 }
