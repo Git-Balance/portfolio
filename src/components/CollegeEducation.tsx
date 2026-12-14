@@ -1,0 +1,5 @@
+function CollegeEducation({collegeName} : {collegeName: string}) {
+    return (
+        <div className="collegeEducation"></div>
+    )
+}
