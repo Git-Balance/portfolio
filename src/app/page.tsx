@@ -13,3 +13,10 @@ export default function Home() {
     </div>
   );
 }
+
+
+// PROMPT [x]: design an outline for the website
+// PROMPT [ ]: Explain the notes.md file
+// PROMPT [x]: write a read me
+// PROMPT [ ]: pick projects
+// PROMPT [ ]: on paper, sketch outline of website
