@@ -2,7 +2,9 @@
 // import "./style.module.scss"
 import styles from "./style.module.scss";
 // import CollegeEducation from "../components/CollegeEducation"
-import CollegeEducation from "@components/CollegeEducation";
+import CollegeEducation from "@components/CollegeEducation/CollegeEducation";
+import TopInfo from "@components/TopInfo/TopInfo"
+
 
 export default function Home() {
   return (
@@ -10,6 +12,12 @@ export default function Home() {
       <p>
         asdf
       </p>
+      <TopInfo
+        name="David Bond"
+        about="asdf"
+        photo_src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" // TODO: Add real photo
+        technologies={["Python", "C", "Odin"]}
+      />
     </div>
   );
 }
