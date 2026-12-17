@@ -15,8 +15,8 @@ export default function Home() {
 }
 
 
-// PROMPT [x]: design an outline for the website
-// PROMPT [ ]: Explain the notes.md file
-// PROMPT [x]: write a read me
-// PROMPT [ ]: pick projects
-// PROMPT [ ]: on paper, sketch outline of website
+// todo [x]: design an outline for the website
+// todo [ ]: Explain the notes.md file
+// todo [x]: write a read me
+// todo [ ]: pick projects
+// todo [ ]: on paper, sketch outline of website
