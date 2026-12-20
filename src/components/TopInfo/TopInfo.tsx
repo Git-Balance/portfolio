@@ -1,18 +1,20 @@
-export default function TopInfo({name, about, photo_src, technologies} : {
+import { ReactNode } from "react"
+
+export default function TopInfo({children, name, photo_src, technologies} : {
+  children: ReactNode,
   name: string,
-  about: string,
+  // about: string,
   photo_src: string,
   technologies: string[]
 }) {
-  console.log(typeof(technologies))
   return (
     <div className="topInfo">
       <h1>{name}</h1>
-      <p>{about}</p>
+      <div className="aboutMe">{children}</div>
       <img src={photo_src} alt="Portrait of {name}" />
       <ul>
         {technologies.map((technology) => {
-          return <li>{technology}</li>
+          return <li key={technology.toLowerCase()}>{technology}</li>
         })}
       </ul>
     </div>
