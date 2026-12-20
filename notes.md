@@ -16,12 +16,12 @@ Content requirements:
 
 
 Outline:
-- [ ] About me
-    - [ ] Irvine
-- [ ] Projects
-- [ ] Work experience
-- [ ] Club involvement
-- [ ] Leadership positions
+- [x] About me
+    - [x] Irvine
+- [x] Projects
+- [x] Work experience
+- [x] Club involvement
+- [x] Leadership positions
 
 
 About me:
