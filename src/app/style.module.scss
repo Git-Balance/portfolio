@@ -9,15 +9,13 @@ body {
   background: blueviolet;
 }
 
-.headerasdf {
-  color: nord.$nord0;
-  background: red;
-}
-
 .rootDiv {
   margin: 10px;
-  padding: 10px;
+  padding: 0px;
   max-width: 750px;
   background: nord.$nord1;
 }
 
+.projects {
+  padding: 10px;
+}
