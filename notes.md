@@ -1,4 +1,4 @@
-
+> This is a file where I put random notes or things I need to keep track of
 
 Section requirements:
 - Add an About Me
