@@ -41,12 +41,16 @@ export default function Home() {
       </div>
       <h2>Clubs</h2>
       <div className="esportsClub">
-        <h3>asdf</h3>
+        <h3>High School eSports Team</h3>
         <p>
           I was part of Valley Center High School's eSports Team for four years, and I was president for three years. We played <a href="https://www.rocketleague.com/">Rocket League</a> and <a href="https://www.smashbros.com/en_GB/index.html">Super Smash Bros Ultimate</a>
         </p>
-
       </div>
+      <BottomInfo
+        resume_link="/resume.pdf"
+        github_profile_link="https://github.com/Git-Balance"
+        linkedin_link="https://www.linkedin.com/in/davidbond001/"
+      />
     </div>
   );
 }
