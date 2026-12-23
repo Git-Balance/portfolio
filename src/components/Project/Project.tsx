@@ -1,4 +1,5 @@
 import { ReactNode } from "react"
+import "./Project.scss"
 
 export default function Project({children, name, photo_src, photo_alt, github_link} : {
   children: ReactNode,
@@ -9,10 +10,14 @@ export default function Project({children, name, photo_src, photo_alt, github_li
 }) {
   return (
     <div className="project">
-      <img src={photo_src} alt={photo_alt} />
-      <h3>{name}</h3>
-      <p>{children}</p>
-      <a href={github_link}></a>
+      <div className="projectImage">
+        <img src={photo_src} alt={photo_alt} />
+      </div>
+      <div className="projectText">
+        <h3>{name}</h3>
+        <p>{children}</p>
+        <a href={github_link}>a</a>
+      </div>
     </div>
   )
 }
