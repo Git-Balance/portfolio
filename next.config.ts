@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
   // sassOptions: {
   //   implementation: 'sass-embedded'
   // },
+
+  basePath: '/portfolio'
 };
 
 export default nextConfig;

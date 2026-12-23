@@ -12,7 +12,7 @@ export default function Home() {
       <div className="content">
         <TopInfo
           name="David Bond"
-          photo_src="/portrait.png" // TODO: Add real photo
+          photo_src="/portfolio/portrait.png" // TODO: Add real photo
           technologies={["Python", "C", "Odin"]}>
           I am a UC Irvine sophmore studying computer science. I enjoy experimenting with game engines and graphics libraries like <a href="https://www.raylib.com/">Raylib</a> and <a href="https://godotengine.org/">Godot</a>.
         </TopInfo>
@@ -51,7 +51,7 @@ export default function Home() {
         </div>
       </div>
       <BottomInfo
-        resume_link="/resume.pdf"
+        resume_link="/portfolio/resume.pdf"
         github_profile_link="https://github.com/Git-Balance"
         linkedin_link="https://www.linkedin.com/in/davidbond001/"
       />

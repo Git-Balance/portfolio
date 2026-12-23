@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d out"
   },
   "dependencies": {
     "gh-pages": "^6.3.0",
@@ -23,7 +23,7 @@
     "@types/react-dom": "19.3.0",
     "babel-plugin-react-compiler": "1.0.0",
     "sass": "^1.107.1",
-    "typescript": "^5"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "@types/react": "19.3.3",
