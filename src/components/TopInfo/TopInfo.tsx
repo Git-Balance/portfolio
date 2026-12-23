@@ -11,14 +11,16 @@ export default function TopInfo({children, name, photo_src, technologies} : {
 }) {
   return (
     <div className="topInfo">
-      <h1>{name}</h1>
-      <div className="aboutMe">{children}</div>
-      <img src={photo_src} alt="Portrait of {name}" />
-      <ul>
-        {technologies.map((technology) => {
-          return <li key={technology.toLowerCase()}>{technology}</li>
-        })}
-      </ul>
+      <img src={photo_src} alt="Portrait of {name}" width="200px"/>
+      <div className="topInfoText">
+        <h1>{name}</h1>
+        <div className="aboutMe">{children}</div>
+        <ul>
+          {technologies.map((technology) => {
+            return <li key={technology.toLowerCase()}>{technology}</li>
+          })}
+        </ul>
+      </div>
     </div>
   )
 }

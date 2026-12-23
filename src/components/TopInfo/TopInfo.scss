@@ -1,3 +1,32 @@
 @use "nord/src/sass/nord.scss";
 
+.topInfo {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  padding-bottom: 10px;
+}
 
+.topInfoText {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.topInfoText ul {
+  margin-top: auto;
+  list-style-type: none;
+}
+
+.topInfoText h1 {
+  margin-bottom: 5px;
+}
+
+.topInfoText ul li {
+  display: inline-block;
+  padding: 3px;
+  background: nord.$nord8;
+  color: black;
+  margin-right: 3px;
+  margin-left: 3px;
+}

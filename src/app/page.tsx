@@ -12,7 +12,7 @@ export default function Home() {
       <div className="content">
         <TopInfo
           name="David Bond"
-          photo_src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" // TODO: Add real photo
+          photo_src="/portrait.png" // TODO: Add real photo
           technologies={["Python", "C", "Odin"]}>
           I am a UC Irvine sophmore studying computer science. I enjoy experimenting with game engines and graphics libraries like <a href="https://www.raylib.com/">Raylib</a> and <a href="https://godotengine.org/">Godot</a>.
         </TopInfo>
@@ -42,7 +42,7 @@ export default function Home() {
             During the summer of 2024, I was accepted into the San Diego Supercomputer Center’s (SDSC) Research Experience for High School Students’ (REHS) summer internship program at UCSD. My job was to review and debug the Jupyter notebooks that train new Expanse Supercomputer users.
           </p>
         </div>
-        <h2>Clubs</h2>
+        <h2 id="clubHeading">Clubs</h2>
         <div className="esportsClub">
           <h3>High School eSports Team</h3>
           <p>
