@@ -16,7 +16,9 @@ export default function Project({children, name, photo_src, photo_alt, github_li
       <div className="projectText">
         <h3>{name}</h3>
         <p>{children}</p>
-        <a href={github_link}>a</a>
+        <a href={github_link}>
+          <img src="/GitHub_Invertocat_Black.svg" width="20px"/>
+        </a>
       </div>
     </div>
   )
