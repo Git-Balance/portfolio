@@ -1,0 +1,4 @@
+body{color:#88c0d0;background-color:#2e3440;font-size:large;line-height:1.4em}.style{background:#8a2be2}.rootDiv{background:#3b4252;max-width:750px;margin:10px;padding:0}.content{padding:10px}#clubHeading{margin-top:10px}a{color:#5e81ac}
+.topInfo{flex-direction:row;gap:10px;padding-bottom:10px;display:flex}.topInfoText{flex-direction:column;flex-grow:1;display:flex}.topInfoText ul{margin-top:auto;list-style-type:none}.topInfoText h1{margin-bottom:5px}.topInfoText ul li{color:#000;background:#88c0d0;margin-left:3px;margin-right:3px;padding:3px;display:inline-block}
+.project{flex-direction:row;padding-top:10px;padding-bottom:10px;display:flex}.projectImage{flex-basis:250px;padding-right:10px}.projectImage img{max-width:230px}.projectText{flex-direction:column;flex-grow:1;display:flex}.projectText a{margin-top:auto}
+.bottomInfo{background-color:#88c0d0;flex-direction:row;justify-content:space-evenly;width:100%;display:flex}.bottomInfo a{color:#000}

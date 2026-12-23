@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/06n19b64n6dll.css","style"]
+:HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/40ejhlck2om23.css","style"]
+:HL["/portrait.png","image"]
+:HL["https://raw.githubusercontent.com/Git-Balance/tiny-renderer-tutorial/refs/heads/main/log/lesson1_cleanwireframe.png","image"]
+:HL["/GitHub_Invertocat_Black.svg","image"]
+:HL["https://raw.githubusercontent.com/Git-Balance/dodge-through-gravity/refs/heads/master/display/example.png","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"AK1Z6MWRa5zKhhy8utw3B","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
