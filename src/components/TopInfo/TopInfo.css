@@ -1,5 +1,3 @@
-@use "nord/src/sass/nord.scss";
-
 .topInfo {
   display: flex;
   flex-direction: row;
@@ -25,7 +23,7 @@
 .topInfoText ul li {
   display: inline-block;
   padding: 3px;
-  background: nord.$nord8;
+  background: var(--nord8);
   color: black;
   margin-right: 3px;
   margin-left: 3px;

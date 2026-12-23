@@ -1,8 +1,6 @@
-@use "nord/src/sass/nord.scss";
-
 body {
-  background-color: nord.$nord0;
-  color: nord.$nord8;
+  background-color: var(--nord0);
+  color: var(--nord8);
   line-height: 1.4em;
   font-size: large;
 }
@@ -15,7 +13,7 @@ body {
   margin: 10px;
   padding: 0px;
   max-width: 750px;
-  background: nord.$nord1;
+  background: var(--nord1);
 }
 
 .content {
@@ -27,5 +25,5 @@ body {
 }
 
 a {
-  color: nord.$nord10
+  color: var(--nord10);
 }

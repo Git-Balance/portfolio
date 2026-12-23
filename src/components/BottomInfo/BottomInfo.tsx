@@ -1,5 +1,4 @@
-import Link from "next/link"
-import "./BottomInfo.scss"
+import "./BottomInfo.css"
 
 export default function BottomInfo({resume_link, github_profile_link, linkedin_link} : {
   resume_link: string,

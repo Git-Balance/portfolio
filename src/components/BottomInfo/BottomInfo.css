@@ -1,11 +1,9 @@
-@use "nord/src/sass/nord.scss";
-
 .bottomInfo {
   display: flex;
   flex-direction: row;
   width: 100%;
   justify-content: space-evenly;
-  background-color: nord.$nord8
+  background-color: var(--nord8);
 }
 
 .bottomInfo a {

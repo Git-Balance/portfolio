@@ -1,10 +1,10 @@
 // import Image from "next/image";
 // import "./style.module.scss"
-import "./style.scss";
+import "./style.css";
 // import CollegeEducation from "@components/CollegeEducation/CollegeEducation";
 import TopInfo from "@components/TopInfo/TopInfo";
 import Project from "@components/Project/Project";
-import BottomInfo from "@components/BottomInfo/BottonInfo";
+import BottomInfo from "@components/BottomInfo/BottomInfo";
 
 export default function Home() {
   return (

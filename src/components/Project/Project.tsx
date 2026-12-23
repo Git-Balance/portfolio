@@ -1,5 +1,5 @@
 import { ReactNode } from "react"
-import "./Project.scss"
+import "./Project.css"
 
 export default function Project({children, name, photo_src, photo_alt, github_link} : {
   children: ReactNode,

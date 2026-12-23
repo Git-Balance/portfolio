@@ -1,6 +1,6 @@
 import { ReactNode } from "react"
 
-import "./TopInfo.scss"
+import "./TopInfo.css"
 
 export default function TopInfo({children, name, photo_src, technologies} : {
   children: ReactNode,
